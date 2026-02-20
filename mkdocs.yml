@@ -1,0 +1,16 @@
+site_name: Proyecto Entornos de Desarrollo
+theme:
+  name: mkdocs
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Inicio: index.md
+  - 'Sección 1: Modelado UML':
+    - 'Casos de Uso': casosuso.md
+    - 'Diagrama de Clases': clases.md
+  - 'Sección 2: Control de Versiones':
+    - 'Fundamentos de Git': git.md
